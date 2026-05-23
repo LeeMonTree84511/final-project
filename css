@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Styled Page</title>
+
+    <style>
+
+        body{
+            background-color: #f0f8ff;
+            font-family: Arial;
+        }
+
+        h1{
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2{
+            color: darkred;
+        }
+
+        p{
+            color: #333333;
+            font-size: 18px;
+        }
+
+        ul{
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        li{
+            margin: 10px 0;
+        }
+
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: red;
+        }
+
+        img{
+            width: 300px;
+            border-radius: 15px;
+        }
+
+        .box{
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>Welcome to My Website</h1>
+
+        <p>
+            This is my first styled webpage using HTML and CSS.
+        </p>
+
+        <h2>My Hobbies</h2>
+
+        <ul>
+            <li>Playing games</li>
+            <li>Listening to music</li>
+            <li>Watching movies</li>
+        </ul>
+
+        <h2>My Favorite Picture</h2>
+
+        <img src="https://picsum.photos/300" alt="Random Image">
+
+        <p>
+            Visit 
+            <a href="https://www.google.com" target="_blank">
+                Google
+            </a>
+        </p>
+
+    </div>
+
+</body>
+</html>

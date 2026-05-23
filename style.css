@@ -1,0 +1,97 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Skip Link */
+.skip-link{
+    position: absolute;
+    left: -999px;
+    top: 10px;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+.skip-link:focus{
+    left: 10px;
+}
+
+/* Navigation */
+nav{
+    background-color: #222;
+    padding: 15px;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    background-color: orange;
+    border-radius: 10px;
+}
+
+/* Grid */
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Flex */
+.flex-gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Images */
+img{
+    border: 5px solid white;
+    padding: 10px;
+    border-radius: 20px;
+    width: 300px;
+    transition: transform 0.3s;
+}
+
+img:hover{
+    transform: scale(1.05);
+}
+
+/* nth-child */
+.flex-gallery img:nth-child(even){
+    border-radius: 50px;
+}
+
+/* Card */
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+p{
+    text-align: center;
+    font-size: 18px;
+}
